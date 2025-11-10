@@ -1,0 +1,31 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Mascota</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+    <h3>Registrar nueva mascota</h3>
+
+    <div class="container mt-3">
+        <form action="{{ request.path }}" method="POST">
+            <label for="nombre">Nombre</label>
+            <input class="form-control" type="text" name="nombre" required>
+
+            <label for="especie">Especie</label>
+            <input class="form-control" type="text" name="especie" placeholder="Perro, Gato..." required>
+
+            <label for="edad">Edad</label>
+            <input class="form-control" type="number" name="edad" min="0" required>
+
+            <label for="dueño">Dueño</label>
+            <input class="form-control" type="text" name="dueño" required>
+
+            <input type="submit" value="Agregar Mascota" class="btn btn-primary mt-3">
+        </form>
+    </div>
+
+</body>
+</html>
